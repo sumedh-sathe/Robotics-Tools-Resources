@@ -44,3 +44,4 @@ https://www.onshape.com/en/
 ## Networking & Interfacing
 * ROS 2 https://github.com/ros2
     * The Robot Operating System (ROS) is a set of software libraries and tools (drivers, algorithms) that help you build robot application
+    * [BotsTest](https://botstest.com/) [ROS 2 application roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) for testing launch configuration and documenting a reproducible handover.
